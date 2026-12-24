@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title description">
+  <title id="title">Medicare dashboard illustration</title>
+  <desc id="description">A healthcare appointment dashboard with doctor profiles and a calendar.</desc>
+  <rect width="800" height="500" fill="#b9cbb5"/>
+  <rect x="78" y="62" width="644" height="376" rx="18" fill="#f8f7ef"/>
+  <rect x="78" y="62" width="145" height="376" rx="18" fill="#26352d"/>
+  <rect x="78" y="62" width="145" height="40" fill="#26352d"/>
+  <circle cx="108" cy="82" r="5" fill="#ef7147"/>
+  <circle cx="126" cy="82" r="5" fill="#cfd8ca"/>
+  <circle cx="144" cy="82" r="5" fill="#cfd8ca"/>
+  <rect x="102" y="135" width="96" height="12" rx="6" fill="#91a09a"/>
+  <rect x="102" y="174" width="78" height="10" rx="5" fill="#718077"/>
+  <rect x="102" y="210" width="88" height="10" rx="5" fill="#718077"/>
+  <rect x="102" y="246" width="68" height="10" rx="5" fill="#718077"/>
+  <text x="252" y="121" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#26352d">Good morning, Srushti</text>
+  <text x="252" y="147" font-family="Arial,sans-serif" font-size="12" fill="#748078">Find a doctor and manage appointments</text>
+  <rect x="252" y="172" width="430" height="55" rx="12" fill="#edf0e8"/>
+  <circle cx="281" cy="199" r="9" fill="none" stroke="#758077" stroke-width="3"/>
+  <line x1="287" y1="205" x2="294" y2="212" stroke="#758077" stroke-width="3"/>
+  <text x="318" y="204" font-family="Arial,sans-serif" font-size="13" fill="#748078">Search doctors, specialties...</text>
+  <text x="252" y="263" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#26352d">Available doctors</text>
+  <rect x="252" y="281" width="202" height="123" rx="12" fill="#fff"/>
+  <rect x="468" y="281" width="214" height="123" rx="12" fill="#fff"/>
+  <circle cx="290" cy="319" r="25" fill="#d6a58e"/>
+  <path d="M272 350c0-17 36-17 36 0v18h-36z" fill="#77a66c"/>
+  <rect x="326" y="302" width="105" height="10" rx="5" fill="#26352d"/>
+  <rect x="326" y="324" width="82" height="7" rx="4" fill="#aab5aa"/>
+  <rect x="506" y="319" width="25" height="25" rx="12" fill="#d8b397"/>
+  <path d="M492 350c0-17 36-17 36 0v18h-36z" fill="#ef7147"/>
+  <rect x="540" y="302" width="118" height="10" rx="5" fill="#26352d"/>
+  <rect x="540" y="324" width="92" height="7" rx="4" fill="#aab5aa"/>
+  <rect x="252" y="365" width="202" height="39" rx="10" fill="#26352d"/>
+  <rect x="468" y="365" width="214" height="39" rx="10" fill="#26352d"/>
+  <text x="306" y="389" font-family="Arial,sans-serif" font-size="12" fill="#fff">Book appointment</text>
+  <text x="530" y="389" font-family="Arial,sans-serif" font-size="12" fill="#fff">Book appointment</text>
+</svg>
