@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title description">
+  <title id="title">Water quality prediction dashboard illustration</title>
+  <desc id="description">A water quality dashboard with prediction metrics and water analysis charts.</desc>
+  <rect width="800" height="500" fill="#d8e5eb"/>
+  <rect x="65" y="58" width="670" height="384" rx="18" fill="#f7faf8"/>
+  <rect x="65" y="58" width="670" height="48" rx="18" fill="#1d3d45"/>
+  <rect x="65" y="88" width="670" height="18" fill="#1d3d45"/>
+  <text x="92" y="88" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#fff">Water Quality Analytics</text>
+  <rect x="93" y="133" width="146" height="92" rx="12" fill="#e7f1ef"/>
+  <rect x="253" y="133" width="146" height="92" rx="12" fill="#e7f1ef"/>
+  <rect x="413" y="133" width="146" height="92" rx="12" fill="#e7f1ef"/>
+  <rect x="573" y="133" width="134" height="92" rx="12" fill="#e7f1ef"/>
+  <text x="110" y="158" font-family="Arial,sans-serif" font-size="11" fill="#668087">PH LEVEL</text>
+  <text x="110" y="198" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#1d3d45">7.2</text>
+  <text x="270" y="158" font-family="Arial,sans-serif" font-size="11" fill="#668087">TURBIDITY</text>
+  <text x="270" y="198" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#1d3d45">2.8</text>
+  <text x="430" y="158" font-family="Arial,sans-serif" font-size="11" fill="#668087">HARDNESS</text>
+  <text x="430" y="198" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#1d3d45">82</text>
+  <text x="590" y="158" font-family="Arial,sans-serif" font-size="11" fill="#668087">RESULT</text>
+  <text x="590" y="198" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#55a66f">SAFE</text>
+  <rect x="93" y="250" width="385" height="159" rx="12" fill="#fff" stroke="#d9e3df"/>
+  <text x="115" y="278" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#1d3d45">Quality trend</text>
+  <line x1="120" y1="381" x2="452" y2="381" stroke="#cad8d4"/>
+  <line x1="120" y1="301" x2="120" y2="381" stroke="#cad8d4"/>
+  <polyline points="120,363 172,342 224,355 276,320 328,337 380,301 452,315" fill="none" stroke="#55a66f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#55a66f"><circle cx="120" cy="363" r="5"/><circle cx="172" cy="342" r="5"/><circle cx="224" cy="355" r="5"/><circle cx="276" cy="320" r="5"/><circle cx="328" cy="337" r="5"/><circle cx="380" cy="301" r="5"/><circle cx="452" cy="315" r="5"/></g>
+  <rect x="498" y="250" width="209" height="159" rx="12" fill="#1d3d45"/>
+  <text x="521" y="282" font-family="Arial,sans-serif" font-size="13" fill="#bcd1d2">Prediction</text>
+  <text x="521" y="325" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#fff">92% confidence</text>
+  <rect x="521" y="347" width="161" height="10" rx="5" fill="#496a70"/>
+  <rect x="521" y="347" width="148" height="10" rx="5" fill="#55a66f"/>
+  <text x="521" y="389" font-family="Arial,sans-serif" font-size="11" fill="#dce8e8">Water suitable for use</text>
+</svg>
